@@ -1,0 +1,26 @@
+name: Restore folders
+on: push
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          mkdir -p data screenshots
+          for f in *.java; do
+            p=$(sed -n 's/^package \([a-z]*\);.*/\1/p' "$f" | head -1)
+            test -n "$p"
+            mkdir -p "src/$p"
+            git mv "$f" "src/$p/$f"
+          done
+          for f in *.txt; do git mv "$f" "data/$f"; done
+          for f in *.png; do git mv "$f" "screenshots/$f"; done
+          git mv download .gitignore
+          javac -encoding UTF-8 -d /tmp/out src/model/*.java src/service/*.java src/gui/*.java
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Restore project folder structure"
+          git push
