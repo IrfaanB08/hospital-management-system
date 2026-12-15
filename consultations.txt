@@ -1,0 +1,1 @@
+CON001|APP001|DR001|PT001|2026-08-26|Patient reports headaches and dizziness for one week.|Hypertension - stage 1

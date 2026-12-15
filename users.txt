@@ -1,0 +1,9 @@
+AD001|admin|admin123|Nurul Aina|admin@example.com|0123456789|Admin Staff|ACTIVE
+MM001|sarah|manager123|Sarah Tan|sarah@example.com|0123456785|Medical Manager|ACTIVE
+DR001|ahmad|doctor123|Dr Ahmad Hassan|ahmad@example.com|0123456788|Doctor|ACTIVE
+PT001|daniel|patient123|Daniel Wong|daniel@example.com|0123456787|Patient|ACTIVE
+PT002|sara|sara123|Sara Lim|sara@example.com|0123456786|Patient|ACTIVE
+MM002|lim|manager123|Lim Wei Ming|lim@example.com|0123456790|Medical Manager|ACTIVE
+DR002|john|doctor123|Dr John Tan|john.tan@example.com|0123456783|Doctor|ACTIVE
+DR003|ali|doctor123|Dr Ali Karim|ali.karim@example.com|0123456781|Doctor|INACTIVE
+PT003|aminah|patient123|Aminah Yusof|aminah@example.com|0123456770|Patient|INACTIVE
